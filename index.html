@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instituto Rodrigo Marques | Harmonização Orofacial e Odontologia em Botucatu</title>
+<meta name="description" content="Harmonização orofacial, toxina botulínica, lentes de contato dental, implantes e próteses em Botucatu/SP. Atendimento com hora marcada. Agende sua avaliação.">
+<link rel="canonical" href="https://rodrigomarquesinstituto.com.br/">
+<meta name="theme-color" content="#2B2622">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Instituto Rodrigo Marques">
+<meta property="og:title" content="Instituto Rodrigo Marques | Harmonização Orofacial e Odontologia em Botucatu">
+<meta property="og:description" content="Realce o que é seu. Sem perder quem você é. Agende sua avaliação pelo WhatsApp.">
+<meta property="og:url" content="https://rodrigomarquesinstituto.com.br/">
+<!-- PLACEHOLDER: imagem de compartilhamento, 1200 x 630 -->
+<meta property="og:image" content="https://kaarrigue.github.io/instituto-rodrigo-marques/compartilhar.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Instituto Rodrigo Marques",
+  "legalName": "FR Clínica de Odontologia e Estética Facial LTDA",
+  "url": "https://rodrigomarquesinstituto.com.br/",
+  "telephone": "+55 14 99730-2034",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Azaleia, 399, Térreo 1, Loja 15, Cond. Boulevard Cidade, Chácara Floresta",
+    "addressLocality": "Botucatu",
+    "addressRegion": "SP",
+    "postalCode": "18603-550",
+    "addressCountry": "BR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -22.8858, "longitude": -48.4450 },
+  "sameAs": [
+    "https://www.instagram.com/institutorodrigomarques/",
+    "https://www.tiktok.com/@institutorodrigomarques"
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --claro:#FAF7F2; --areia:#E8DDCF; --nude:#C9A98E; --grafite:#2B2622; --dourado:#B08D57;
+  --dourado-texto:#775A2D; /* dourado escurecido: contraste AA em texto sobre fundo claro */
+  --apoio:#5A5047; --linha:#d3c4b2;
+  --titulo:"Cormorant Garamond",Georgia,serif; --texto:Inter,system-ui,sans-serif;
+  --margem:20px; --secao:88px; --vao:16px;
+  --raio:24px; --raio-g:32px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{font:400 1rem/1.6 var(--texto);color:var(--grafite);background:var(--claro);-webkit-font-smoothing:antialiased}
+body.travado{overflow:hidden}
+h1,h2,h3,.serifa{font-family:var(--titulo);font-weight:500;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;font-variant-numeric:lining-nums}
+h2{font-size:clamp(2.6rem,5.6vw,5.25rem)}
+h3{font-size:1.75rem}
+p{max-width:60ch;text-wrap:pretty}
+ul,ol{list-style:none;padding:0}
+a{color:inherit;text-underline-offset:5px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+:focus-visible{outline:3px solid var(--dourado-texto);outline-offset:4px}
+.escuro :focus-visible,.topo:not(.rolou) :focus-visible{outline-color:var(--claro)}
+section{padding:var(--secao) var(--margem)}
+.areia{background:var(--areia)}
+.escuro{background:var(--grafite);color:var(--claro)}
+.pular{position:absolute;left:-9999px;z-index:90}
+.pular:focus{left:16px;top:16px;background:#fff;color:var(--grafite);padding:12px 18px}
+.ico{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}
+
+/* botão em pílula com seta */
+.pilula{display:inline-flex;align-items:center;justify-content:space-between;gap:26px;min-height:56px;padding:6px 6px 6px 26px;border-radius:99px;background:var(--grafite);color:var(--claro);font-weight:500;text-decoration:none;white-space:nowrap}
+.pilula i{width:44px;height:44px;border-radius:50%;background:var(--claro);color:var(--grafite);display:grid;place-items:center;overflow:hidden}
+.pilula svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.pilula:hover svg{transform:translate(3px,-3px)}
+.pilula.clara{background:var(--claro);color:var(--grafite)}
+.pilula.clara i{background:var(--grafite);color:var(--claro)}
+.pilula.baixa{min-height:48px;gap:18px;padding-left:20px;font-size:.9375rem}
+.pilula.baixa i{width:36px;height:36px}
+
+/* espaço de foto */
+.foto{position:relative;overflow:hidden;border-radius:var(--raio-g);background:radial-gradient(circle at 70% 20%,#f3ebe0,transparent 60%),var(--areia);color:var(--apoio);display:flex;align-items:flex-end;padding:24px;font-style:italic;font-size:.9375rem}
+.foto.tom{background:radial-gradient(circle at 70% 20%,#e6d5c3,transparent 60%),#d6c0aa;color:#463d35}
+.vitrine .foto img{object-position:50% 22%}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* 1. navegação */
+.topo{position:fixed;inset:0 0 auto;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:12px var(--margem);min-height:72px;color:var(--claro);transition:background .3s,color .3s}
+.topo.rolou{background:rgba(250,247,242,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:var(--grafite)}
+.logo{display:inline-flex;align-items:center;gap:10px;font-size:clamp(1.25rem,5.6vw,1.5rem);font-weight:600;text-decoration:none;line-height:1;white-space:nowrap}
+.logo svg{width:1.4em;height:1.4em;fill:currentColor;flex:none}
+.topo nav,.topo .pilula{display:none}
+.topo nav a{text-decoration:none;font-size:.9375rem;padding:10px 0}
+.topo nav a:hover{text-decoration:underline}
+.abre-menu{min-height:44px;padding:0 4px;font-weight:500}
+
+/* 2. menu em tela cheia */
+.menu{position:fixed;inset:0;z-index:60;background:var(--grafite);color:var(--claro);padding:12px var(--margem) 40px;overflow:auto;visibility:hidden;opacity:0;transform:translateY(-24px);transition:opacity .35s,transform .35s ease-out,visibility 0s .35s}
+.menu.aberto{visibility:visible;opacity:1;transform:none;transition:opacity .35s,transform .35s ease-out}
+.menu-topo{display:flex;justify-content:space-between;align-items:center;min-height:48px;margin-bottom:36px}
+.menu-topo button{min-height:44px;font-weight:500}
+.colunas{display:grid;gap:40px}
+.colunas h2{font:500 1rem var(--texto);letter-spacing:0;color:var(--nude);margin-bottom:12px}
+.colunas .grande a{display:block;font:500 2.25rem/1.1 var(--titulo);text-decoration:none;padding:7px 0}
+.colunas .grande a:hover{color:var(--nude)}
+.colunas p{margin-bottom:20px}
+.colunas .contatos a{display:block;padding:8px 0}
+.colunas .contatos p{margin-top:8px}
+
+/* 3. modal */
+dialog{margin:auto;width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:0;border-radius:var(--raio-g);padding:28px;background:var(--claro);color:var(--grafite)}
+dialog[open]{animation:surgir .3s ease-out}
+dialog::backdrop{background:rgba(43,38,34,.7)}
+@keyframes surgir{from{opacity:0;transform:translateY(24px)}}
+.dlg-topo{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:12px}
+dialog h2{font-size:2.75rem}
+dialog h3{font-size:1.5rem;margin:20px 0 6px}
+.fechar{min-height:44px;font-weight:500;text-decoration:underline;text-underline-offset:5px;flex:none}
+form{display:grid;gap:18px}
+dialog form{margin-top:24px}
+label{display:block;font-weight:500;margin-bottom:6px}
+input,select{width:100%;min-height:54px;padding:0 18px;border:1px solid #8b7c6d;border-radius:16px;background:#fff;color:var(--grafite);font:inherit}
+[aria-invalid=true]{border:2px solid #9b2c1f;background:#fff6f4}
+.consentimento{font-size:.875rem;color:var(--apoio)}
+.consentimento button{text-decoration:underline;text-underline-offset:3px}
+.estado{font-weight:500}
+.estado:empty{display:none}
+.estado.erro{color:#8e2519}
+.estado.ok{color:#2f5a3a}
+
+/* 4. hero */
+.hero{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;overflow:hidden;color:var(--claro);display:grid;grid-template-rows:1fr auto;gap:40px;padding-top:112px;padding-bottom:28px;background:radial-gradient(ellipse 60% 75% at 66% 42%,var(--areia),var(--nude) 60%,#a98468)}
+.hero video,.hero .fundo,.hero .veu{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover}
+.hero .veu{z-index:-1;background:linear-gradient(180deg,rgba(54,33,18,.74),rgba(62,38,20,.62) 45%,rgba(43,28,18,.8))}
+.blob{position:absolute;z-index:-1;width:min(110vw,860px);right:-18%;top:8%;animation:flutuar 22s ease-in-out infinite alternate}
+@keyframes flutuar{to{transform:translate(-5%,4%) rotate(14deg)}}
+h1{font-size:clamp(3.1rem,7.4vw,7.25rem);line-height:1}
+h1 span{display:block}
+.hero-base{display:grid;gap:32px}
+.hero-itens{display:grid;gap:14px}
+.hero-itens li{display:flex;align-items:center;gap:14px;font-weight:500}
+.hero-chama p{font:500 clamp(1.6rem,2.6vw,2.4rem)/1.15 var(--titulo);margin-bottom:22px;max-width:20em}
+
+/* 5. carrossel */
+.indicadores{padding-left:0;padding-right:0;overflow:hidden}
+.ind-topo{padding:0 var(--margem);margin-bottom:44px;display:grid;gap:20px}
+.ind-topo h2{max-width:13em}
+.ind-topo button{justify-self:start;min-height:44px;font-weight:500;text-decoration:underline;text-underline-offset:5px}
+.esteira{display:flex;width:max-content;animation:rolar 64s linear infinite}
+.esteira:hover,.esteira.parada{animation-play-state:paused}
+@keyframes rolar{to{transform:translateX(-50%)}}
+.ind{width:min(82vw,380px);height:470px;margin-right:var(--vao);padding:26px;border-radius:var(--raio-g);background:var(--grafite);color:var(--claro);display:flex;flex-direction:column;justify-content:space-between}
+.ind header{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.ind .valor{font:500 4.5rem/.8 var(--titulo);font-variant-numeric:lining-nums;color:var(--dourado);letter-spacing:-.03em;white-space:nowrap}
+.ind .valor.palavra{font-size:2.75rem;line-height:1}
+.ind .valor small{font:400 .9375rem var(--texto);letter-spacing:0;margin-left:6px;color:var(--areia)}
+.ind h3{font:500 1rem/1.3 var(--texto);letter-spacing:0;text-align:right}
+.ind h3 span{display:block;font-weight:400;font-size:.875rem;color:var(--areia)}
+.ind .roda{width:132px;height:132px;border-radius:50%;background:var(--areia);color:var(--grafite);display:grid;place-items:center;align-self:center}
+.ind .roda svg{width:60px;height:60px;stroke-width:.8}
+.ind p{font-size:1rem;min-height:3.2em}
+
+/* 6. diferenciais */
+.cab{margin-bottom:clamp(40px,5vw,72px)}
+.cab p{margin-top:20px;font-size:1.0625rem;color:var(--apoio)}
+.cards4{display:grid;gap:var(--vao)}
+.card{background:var(--areia);border-radius:var(--raio);padding:28px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;gap:36px}
+.card h3{margin-bottom:10px}
+
+/* 7. lista numerada */
+.ese{display:grid;gap:40px}
+.ese h2{margin-bottom:36px}
+.ese li{display:grid;grid-template-columns:44px 1fr;padding:22px 0;border-top:1px solid #c6b39e}
+.ese li>span{color:var(--dourado-texto);font-weight:500;padding-top:8px}
+.ese h3{font-size:clamp(2.25rem,3.6vw,3.25rem);margin-bottom:6px}
+.ese .foto{min-height:460px}
+
+/* 8. declaração */
+.declara{min-height:88vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;text-align:center}
+.declara h2{font-size:clamp(3.5rem,10.5vw,10.5rem);line-height:.95}
+.declara h2 span{display:block}
+
+/* 9. vitrine */
+.vitrine{text-align:center}
+.vitrine .cab p{margin-inline:auto}
+.vitrine .foto{aspect-ratio:4/5;max-width:1240px;margin-inline:auto;box-shadow:0 40px 70px -35px rgba(43,38,34,.45);text-align:left}
+.legendas{max-width:1240px;margin:36px auto 0;display:grid;gap:12px;font-weight:500}
+
+/* 10. tratamentos */
+.grade6{display:grid;gap:var(--vao)}
+.grade6 .card{background:var(--claro)}
+.grade6 p{color:var(--apoio)}
+
+/* 11. condições */
+.condicoes .cab h2{max-width:15em;margin-bottom:28px}
+.grupos{display:grid;gap:36px}
+.grupo{border-top:1px solid var(--linha);padding-top:22px}
+.grupo h3{margin-bottom:18px}
+.grupo h3 span{color:var(--dourado-texto)}
+.grupo li{padding:5px 0;font-size:.9375rem;color:var(--apoio)}
+
+/* vídeos */
+.videos{padding-left:0;padding-right:0}
+.videos .cab{padding:0 var(--margem);display:flex;flex-wrap:wrap;gap:28px;align-items:flex-end;justify-content:space-between}
+.videos .cab p{color:var(--areia)}
+.setas{display:flex;gap:12px}
+.setas button{width:56px;height:56px;border-radius:50%;border:1px solid var(--nude);display:grid;place-items:center}
+.setas button[aria-disabled=true]{opacity:.4;cursor:default}
+.setas svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.setas button:first-child svg{transform:rotate(180deg)}
+.fita{display:flex;gap:var(--vao);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--margem);padding:6px var(--margem);scrollbar-width:none}
+.fita::-webkit-scrollbar{display:none}
+.fita li{flex:0 0 min(78vw,340px);scroll-snap-align:start}
+.reel{display:flex;flex-direction:column;height:100%;border-radius:var(--raio-g);overflow:hidden;background:var(--claro);color:var(--grafite);text-decoration:none}
+.reel:focus-visible{outline-offset:2px}
+.reel .capa{position:relative;aspect-ratio:9/10;overflow:hidden}
+.reel img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease-out}
+.reel:hover img{transform:scale(1.03)}
+.reel .tocar{position:absolute;left:18px;bottom:18px;width:60px;height:60px;border-radius:50%;background:var(--claro);display:grid;place-items:center}
+.reel .tocar svg{width:22px;height:22px;fill:currentColor;margin-left:3px}
+.reel .texto{display:flex;flex-direction:column;gap:8px;flex:1;padding:22px 24px 24px}
+.reel p{color:var(--apoio)}
+.reel small{margin-top:auto;padding-top:12px;font-size:.875rem;font-weight:500;color:var(--dourado-texto)}
+#assistir{width:min(440px,calc(100vw - 24px));padding:20px}
+#assistir h2{font-size:1.75rem}
+#assistir video{display:block;width:100%;max-height:calc(100dvh - 150px);border-radius:var(--raio);background:#000}
+
+/* 12. caminhos */
+.caminhos{display:grid;gap:40px}
+.opcoes{display:grid;gap:22px}
+.opcoes li{border-top:1px solid #c6b39e;padding-top:16px}
+.opcoes h3{margin-bottom:4px}
+.apoio-cta{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.apoio-cta p{font-size:1.125rem}
+.caminhos .foto{aspect-ratio:4/3}
+
+/* 13. públicos */
+.publicos{display:grid;gap:var(--vao)}
+.publico{border-radius:var(--raio-g);background:var(--areia);padding:28px}
+.publico+.publico{background:var(--nude)}
+.publico h2{font-size:clamp(2.4rem,3.8vw,3.75rem);margin-bottom:12px}
+.publico .foto{aspect-ratio:16/10;border-radius:var(--raio);margin:28px 0 18px}
+.publico li{padding:12px 0 12px 24px;position:relative;border-bottom:1px solid rgba(43,38,34,.18)}
+.publico li:last-child{border:0}
+.publico li::before{content:"";position:absolute;left:2px;top:1.35em;width:7px;height:7px;border-radius:50%;background:var(--grafite)}
+
+/* 14. linha do tempo */
+.tempo{background:radial-gradient(ellipse 50% 70% at 88% 12%,#6d523b,transparent),radial-gradient(ellipse 45% 60% at 10% 95%,#594330,transparent),var(--grafite)}
+.tempo .cab h2{max-width:13em}
+.etapas{position:relative;display:grid;gap:44px}
+.etapas::before{content:"";position:absolute;background:#8d7761;left:31px;top:32px;bottom:120px;width:1px}
+.etapas>li{position:relative;display:grid;grid-template-columns:64px 1fr;gap:20px}
+.etapas .bola{width:64px;height:64px;border-radius:50%;background:var(--areia);color:var(--grafite);display:grid;place-items:center}
+.etapas h3{font-size:2.125rem;margin-bottom:8px}
+.etapas ul{margin-top:16px}
+.etapas ul li{padding:5px 0 5px 20px;position:relative}
+.etapas ul li::before{content:"";position:absolute;left:2px;top:1em;width:6px;height:6px;border-radius:50%;background:var(--dourado)}
+
+/* 15. dúvidas */
+.faq{display:grid;gap:36px}
+.faq .foto{aspect-ratio:4/3}
+.faq h2{margin-bottom:28px}
+.faq h3{font:500 1.0625rem/1.4 var(--texto);letter-spacing:0}
+.pergunta{border-top:1px solid var(--linha)}
+.pergunta:last-child{border-bottom:1px solid var(--linha)}
+.pergunta button{display:flex;width:100%;justify-content:space-between;align-items:center;gap:20px;padding:20px 2px;font-weight:500}
+.pergunta button:focus-visible{outline-offset:-3px}
+.pergunta svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;flex:none;transition:transform .3s}
+[aria-expanded=true]>svg{transform:rotate(45deg)}
+.resposta{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .35s ease-out,visibility 0s .35s}
+.resposta.aberta{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .35s ease-out}
+.resposta>div{overflow:hidden}
+.resposta p{padding:0 40px 24px 2px;color:var(--apoio)}
+
+/* 16. chamada final */
+.final{display:grid;gap:40px}
+.final h2{font-size:clamp(2.6rem,4.9vw,5.25rem);margin-bottom:36px}
+.final h2 span{display:block}
+.final .foto{aspect-ratio:4/5}
+.final figcaption{margin-top:16px}
+.fale{display:grid;gap:var(--vao);padding-top:0}
+.fale .caixa{background:var(--claro);border-radius:var(--raio-g);padding:28px}
+.fale h2{font-size:clamp(2.4rem,3.8vw,3.75rem);margin-bottom:24px}
+.fale iframe{width:100%;height:100%;min-height:400px;border:0;border-radius:var(--raio-g);background:#d6c0aa;display:block}
+
+/* 17. rodapé */
+footer{padding:72px var(--margem) 110px;font-size:.9375rem}
+.rod{display:grid;grid-template-columns:1fr 1fr;gap:36px 20px}
+.rod h2{font:500 .9375rem var(--texto);letter-spacing:0;color:var(--nude);margin-bottom:8px}
+.rod a,.rod button{display:block;padding:7px 0;text-decoration:none}
+.rod a:hover,.rod button:hover{text-decoration:underline;text-underline-offset:5px}
+.rod .larga{grid-column:1/-1}
+.identifica{margin-top:48px;padding-top:28px;border-top:1px solid #5b5149;display:grid;gap:14px;color:var(--areia)}
+.identifica p{max-width:90ch}
+
+.zap{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--grafite);color:var(--claro);box-shadow:0 0 0 2px var(--claro),0 12px 26px rgba(43,38,34,.35);display:grid;place-items:center;transition:opacity .3s,transform .3s,visibility .3s}
+.js .zap:not(.visivel){opacity:0;visibility:hidden;transform:translateY(16px)}
+
+.js .surge{opacity:0;transform:translateY(24px);transition:opacity .6s ease-out var(--d,0ms),transform .6s ease-out var(--d,0ms)}
+.js .surge.visto{opacity:1;transform:none}
+
+@media(min-width:640px){
+  .cards4,.grupos,.opcoes{grid-template-columns:1fr 1fr}
+  .grade6{grid-template-columns:1fr 1fr}
+  .legendas{grid-template-columns:repeat(3,1fr)}
+  .vitrine .foto,.caminhos .foto{aspect-ratio:16/8}
+  .rod{grid-template-columns:repeat(4,1fr)}
+  .rod .larga{grid-column:auto}
+  dialog{padding:40px}
+}
+@media(min-width:1000px){
+  :root{--margem:clamp(32px,3.2vw,56px);--secao:clamp(110px,10vw,168px);--vao:20px}
+  .topo{gap:18px}
+  .topo nav{display:flex;gap:clamp(14px,2vw,30px);white-space:nowrap}
+  .topo nav a{font-size:clamp(.875rem,1.1vw,.9375rem)}
+  .topo .pilula{display:inline-flex}
+  .abre-menu{display:none}
+  .hero{padding-bottom:40px}
+  .hero-base{grid-template-columns:1fr 1fr;align-items:end}
+  .ind-topo{grid-template-columns:1fr auto;align-items:end}
+  .ind-topo h2,.ind-topo p{grid-column:1}
+  .ind-topo button{grid-column:2;grid-row:2}
+  .cards4{grid-template-columns:repeat(4,1fr)}
+  .card{min-height:380px;padding:32px}
+  .ese{grid-template-columns:1.1fr 1fr;gap:clamp(48px,7vw,120px)}
+  .ese .foto{height:calc(100vh - 120px);position:sticky;top:96px}
+  .grade6{grid-template-columns:repeat(3,1fr)}
+  .grade6 .card{min-height:320px}
+  .grupos{grid-template-columns:repeat(4,1fr);gap:0}
+  .grupo{border-top:0;border-left:1px solid var(--linha);padding:4px 24px 40px}
+  .grupo h3{min-height:2.1em}
+  .opcoes{grid-template-columns:repeat(4,1fr)}
+  .publicos{grid-template-columns:1fr 1fr}
+  .publico{padding:40px}
+  .etapas{grid-template-columns:repeat(3,1fr);gap:40px}
+  .etapas::before{left:0;right:0;top:32px;bottom:auto;width:auto;height:1px}
+  .etapas>li{display:block}
+  .etapas .bola{margin-bottom:32px}
+  .faq{grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,88px);align-items:start}
+  .faq .foto{aspect-ratio:auto;height:calc(100vh - 120px);position:sticky;top:96px}
+  .final{grid-template-columns:1.35fr 1fr;gap:64px;align-items:center}
+  .fale{grid-template-columns:1fr 1.2fr}
+  .fale .caixa{padding:40px}
+  .zap{right:28px;bottom:28px}
+  footer{padding-bottom:56px}
+}
+@media(min-width:700px) and (max-width:999px){.colunas{grid-template-columns:repeat(3,1fr)}.colunas .grande a{font-size:1.9rem}.colunas .pilula{gap:12px;padding-left:18px;font-size:.875rem}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .surge{opacity:1;transform:none}
+  .trilho{overflow-x:auto}
+  .ind-topo button,.esteira [aria-hidden=true].ind{display:none}
+}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<!-- Ícones próprios, em traço fino -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="marca" viewBox="0 0 179 179"><circle cx="65.5" cy="17.5" r="17.5"/><circle cx="17.5" cy="65.5" r="17.5"/><circle cx="113.5" cy="65.5" r="17.5"/><circle cx="161.5" cy="65.5" r="17.5"/><circle cx="17.5" cy="113.5" r="17.5"/><circle cx="65.5" cy="113.5" r="17.5"/><circle cx="161.5" cy="113.5" r="17.5"/><circle cx="113.5" cy="161.5" r="17.5"/><path d="M96 17.5A17.5 17.5 0 1 1 113.5 35A30.5 30.5 0 0 0 113.5 96A17.5 17.5 0 0 1 113.5 131A30.5 30.5 0 0 0 83 161.5A17.5 17.5 0 1 1 65.5 144A30.5 30.5 0 0 0 65.5 83A17.5 17.5 0 0 1 65.5 48A30.5 30.5 0 0 0 96 17.5Z"/></symbol>
+  <symbol id="seta" viewBox="0 0 20 20"><path d="M5 15 15 5M7 5h8v8"/></symbol>
+  <symbol id="mais" viewBox="0 0 22 22"><path d="M11 3v16M3 11h16"/></symbol>
+  <symbol id="rosto" viewBox="0 0 32 32"><path d="M16 4c6 0 9 4 9 10 0 7-4 14-9 14S7 21 7 14c0-6 3-10 9-10Z"/><path d="M11.500 13.500h2M18.500 13.500h2M16 14v4.500M13 22.500c2 1.300 4 1.300 6 0"/></symbol>
+  <symbol id="folha" viewBox="0 0 32 32"><path d="M8 24C3 13 12 5 27 5c0 15-8 23-19 19ZM5 28c3-7 8-12 14-15"/></symbol>
+  <symbol id="relogio" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M16 9v7l5 3"/></symbol>
+  <symbol id="seringa" viewBox="0 0 32 32"><path d="m20 5 7 7M23.500 8.500l-3.500 3.500M15 9l8 8L12 28l-8-8ZM8 24l-4 4M12 12l3 3M9 15l3 3"/></symbol>
+  <symbol id="gota" viewBox="0 0 32 32"><path d="M16 4c5 6.500 8 10.500 8 15a8 8 0 0 1-16 0c0-4.500 3-8.500 8-15ZM12 19.500a4 4 0 0 0 4 4"/></symbol>
+  <symbol id="brilho" viewBox="0 0 32 32"><path d="M14 6c1 7 3 9 10 10-7 1-9 3-10 10-1-7-3-9-10-10 7-1 9-3 10-10ZM25 4v6M22 7h6"/></symbol>
+  <symbol id="dente" viewBox="0 0 32 32"><path d="M10 5c-4 0-5.500 4-4.500 8 .8 3.500 2 5 2.500 9 .4 3 1 5 2.500 5 2.500 0 2-8 5.500-8s3 8 5.500 8c1.500 0 2.100-2 2.500-5 .5-4 1.700-5.500 2.500-9 1-4-.5-8-4.500-8-2.500 0-3.500 1.500-6 1.500S12.500 5 10 5Z"/></symbol>
+  <symbol id="implante" viewBox="0 0 32 32"><path d="M9 12c-2-5 0-8 3-8 1.500 0 2.500 1 4 1s2.500-1 4-1c3 0 5 3 3 8ZM12 12v4h8v-4M12 16l1.500 11 2.500 2 2.500-2L20 16M11.500 19.500l9-1.500M12.500 23l7-1.200M13 26.300l6-1"/></symbol>
+  <symbol id="protese" viewBox="0 0 32 32"><path d="M4 11c0-3 3-5 12-5s12 2 12 5c0 8-3 14-5 14s-2-5-3-5-1 5-4 5-3-5-4-5-1 5-3 5-5-6-5-14ZM12 7v12.500M20 7v12.500"/></symbol>
+  <symbol id="conversa" viewBox="0 0 32 32"><path d="M5 6h22v16H14l-6 5v-5H5ZM10 12h12M10 16h8"/></symbol>
+  <symbol id="plano" viewBox="0 0 32 32"><path d="M7 6h18v22H7ZM12 4h8v4h-8ZM11 14l1.500 1.500L15 13M18 14h4M11 21l1.500 1.500L15 20M18 21h4"/></symbol>
+  <symbol id="ciclo" viewBox="0 0 32 32"><path d="M6 14a10.500 10.500 0 0 1 19-3M26 5v6h-6M26 18a10.500 10.500 0 0 1-19 3M6 27v-6h6"/></symbol>
+  <symbol id="zap" viewBox="0 0 32 32"><path d="m4 28 1.900-6.200a12 12 0 1 1 4.500 4.700Z"/><path d="M12 10.500c-1.500 1-1.500 3 0 5.500s4 4.500 6.500 5.200c1.500.4 2.800-.5 3-2l-3-1.700-1.500 1.300c-1.500-.6-2.800-1.900-3.500-3.400l1.200-1.500Z"/></symbol>
+</svg>
+
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<!-- BLOCO 1: navegação -->
+<header class="topo">
+  <a class="logo serifa" href="#inicio"><svg aria-hidden="true"><use href="#marca"/></svg>Instituto Rodrigo Marques</a>
+  <nav aria-label="Principal">
+    <a href="#tratamentos">Tratamentos</a>
+    <a href="#o-que-tratamos">O que tratamos</a>
+    <a href="#para-voce">Para você</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <button class="pilula baixa" type="button" data-abrir="agendar">Agendar avaliação <i><svg aria-hidden="true"><use href="#seta"/></svg></i></button>
+  <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<!-- BLOCO 2: menu em tela cheia -->
+<div class="menu escuro" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="menu-topo"><span class="logo serifa"><svg aria-hidden="true"><use href="#marca"/></svg>Instituto Rodrigo Marques</span><button type="button" id="fechaMenu">Fechar</button></div>
+  <div class="colunas">
+    <nav class="grande" aria-label="Menu"><h2>Explore</h2>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#sobre">Sobre o Instituto</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <div><h2>Garanta seu horário</h2>
+      <p>Atendemos com hora marcada. Comece por uma avaliação.</p>
+      <button class="pilula clara" type="button" data-abrir="agendar">Agendar avaliação <i><svg aria-hidden="true"><use href="#seta"/></svg></i></button>
+    </div>
+    <div class="contatos"><h2>Contato</h2>
+      <a href="https://wa.me/5514997302034" target="_blank" rel="noopener">WhatsApp (14) 99730-2034</a>
+      <a href="https://www.instagram.com/institutorodrigomarques/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@institutorodrigomarques" target="_blank" rel="noopener">TikTok</a>
+      <p>Chácara Floresta, Botucatu/SP</p>
+    </div>
+  </div>
+</div>
+
+<main id="conteudo">
+
+<!-- BLOCO 4: hero -->
+<section class="hero" id="inicio">
+  <!-- para usar vídeo, troque a <img> por: <video autoplay muted loop playsinline src="hero.mp4" poster="hero.jpg" aria-hidden="true" tabindex="-1"></video> -->
+  <img class="fundo" src="hero.jpg" alt="" width="1920" height="2613" fetchpriority="high">
+  <div class="veu"></div>
+  <svg class="blob" viewBox="0 0 600 600" aria-hidden="true"><path fill="#B08D57" fill-opacity=".15" d="M421 88c73 43 127 121 124 203-3 80-63 110-104 171-42 62-91 112-166 103-79-9-139-77-184-147C47 350 22 266 59 197c35-66 103-74 170-105 66-30 124-43 192-4Z"/></svg>
+  <h1><span>Realce o que é seu.</span> <span>Sem perder quem você é.</span></h1>
+  <div class="hero-base">
+    <ul class="hero-itens">
+      <li><svg class="ico" aria-hidden="true"><use href="#plano"/></svg>Planejamento personalizado</li>
+      <li><svg class="ico" aria-hidden="true"><use href="#folha"/></svg>Resultados naturais</li>
+      <li><svg class="ico" aria-hidden="true"><use href="#relogio"/></svg>22 anos de experiência</li>
+    </ul>
+    <div class="hero-chama">
+      <p>Harmonização orofacial e odontologia estética em Botucatu.</p>
+      <button class="pilula clara" type="button" data-abrir="agendar">Agendar avaliação <i><svg aria-hidden="true"><use href="#seta"/></svg></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- BLOCO 5: carrossel de indicadores (os 7 cards são duplicados pelo script para o loop) -->
+<section class="indicadores" aria-labelledby="t-ind">
+  <div class="ind-topo">
+    <h2 id="t-ind" class="surge">Quer entender o que cada tratamento faz por você?</h2>
+    <p class="surge">Informação clara antes de qualquer decisão.</p>
+    <button type="button" id="pausa" aria-pressed="false">Pausar movimento</button>
+  </div>
+  <div class="trilho"><div class="esteira">
+    <article class="ind"><header><div class="valor">22<small>anos</small></div><h3>Experiência<span>Dr. Rodrigo Rosa Marques</span></h3></header><div class="roda"><svg class="ico" aria-hidden="true"><use href="#relogio"/></svg></div><p>Tempo de prática clínica dedicada à estética e à reabilitação.</p></article>
+    <article class="ind"><header><div class="valor">4–6<small>meses</small></div><h3>Toxina botulínica<span>Duração média</span></h3></header><div class="roda"><svg class="ico" aria-hidden="true"><use href="#seringa"/></svg></div><p>Tempo médio de efeito da aplicação.</p></article>
+    <article class="ind"><header><div class="valor">3–7<small>dias</small></div><h3>Toxina botulínica<span>Início do efeito</span></h3></header><div class="roda"><svg class="ico" aria-hidden="true"><use href="#ciclo"/></svg></div><p>Quando o resultado começa a aparecer.</p></article>
+    <article class="ind"><header><div class="valor">9–18<small>meses</small></div><h3>Ácido hialurônico<span>Duração média</span></h3></header><div class="roda"><svg class="ico" aria-hidden="true"><use href="#gota"/></svg></div><p>Varia conforme a área tratada e o organismo.</p></article>
+    <article class="ind"><header><div class="valor palavra">Imediato</div><h3>Ácido hialurônico<span>Resultado visível</span></h3></header><div class="roda"><svg class="ico" aria-hidden="true"><use href="#brilho"/></svg></div><p>O preenchimento aparece logo após o procedimento.</p></article>
+    <article class="ind"><header><div class="valor">7<small>áreas</small></div><h3>Harmonização<span>Mais tratadas</span></h3></header><div class="roda"><svg class="ico" aria-hidden="true"><use href="#rosto"/></svg></div><p>Lábios, bigode chinês, olheiras, maçãs, mandíbula, nariz e testa.</p></article>
+    <article class="ind"><header><div class="valor">5<small>tratamentos</small></div><h3>Instituto<span>Num só lugar</span></h3></header><div class="roda"><svg class="ico" aria-hidden="true"><use href="#dente"/></svg></div><p>Harmonização, Botox Clube, lentes, implantes e próteses.</p></article>
+  </div></div>
+</section>
+
+<!-- BLOCO 6: diferenciais -->
+<section style="padding-top:0">
+  <div class="cab surge"><h2>Rosto. Sorriso. Autoestima.</h2><p>22 anos de experiência · 5 tratamentos · atendimento individual</p></div>
+  <div class="cards4 cascata">
+    <article class="card"><svg class="ico" aria-hidden="true"><use href="#rosto"/></svg><div><h3>Avaliação individual</h3><p>Cada rosto e cada sorriso começam com uma conversa e um exame cuidadoso.</p></div></article>
+    <article class="card"><svg class="ico" aria-hidden="true"><use href="#plano"/></svg><div><h3>Planejamento sob medida</h3><p>O plano é feito para os seus traços, não para uma tendência.</p></div></article>
+    <article class="card"><svg class="ico" aria-hidden="true"><use href="#folha"/></svg><div><h3>Naturalidade como princípio</h3><p>O objetivo é realçar, não transformar em outra pessoa.</p></div></article>
+    <article class="card"><svg class="ico" aria-hidden="true"><use href="#ciclo"/></svg><div><h3>Acompanhamento contínuo</h3><p>Retornos programados para manter o resultado ao longo do tempo.</p></div></article>
+  </div>
+</section>
+
+<!-- BLOCO 7: lista numerada + imagem -->
+<section class="ese areia">
+  <div>
+    <h2 class="surge">E se cuidar de você fosse…</h2>
+    <ol class="cascata">
+      <li><span>01</span><div><h3>Simples</h3><p>Uma avaliação, um plano claro, sem surpresas.</p></div></li>
+      <li><span>02</span><div><h3>Natural</h3><p>Resultados que combinam com o seu rosto.</p></div></li>
+      <li><span>03</span><div><h3>Seguro</h3><p>Procedimentos minimamente invasivos e planejados.</p></div></li>
+      <li><span>04</span><div><h3>Próximo</h3><p>Atendimento direto com quem faz o procedimento.</p></div></li>
+      <li><span>05</span><div><h3>Feito para você</h3><p>Nada de pacote pronto: tudo começa nos seus traços.</p></div></li>
+    </ol>
+  </div>
+  <div class="foto tom"><img src="avaliacao.jpg" alt="Mãos do profissional durante uma avaliação facial" loading="lazy"></div>
+</section>
+
+<!-- BLOCO 8: declaração -->
+<section class="declara escuro">
+  <h2 class="surge"><span>Seu sorriso.</span> <span>Sua história.</span></h2>
+  <button class="pilula clara surge" type="button" data-abrir="agendar">Agendar avaliação <i><svg aria-hidden="true"><use href="#seta"/></svg></i></button>
+</section>
+
+<!-- BLOCO 9: vitrine -->
+<section class="vitrine" id="sobre">
+  <div class="cab surge"><h2>Um espaço pensado para o seu conforto.</h2><p>Nossa missão é proporcionar uma transformação que vai além da aparência.</p></div>
+  <div class="foto surge"><img src="instituto.jpg" alt="Área de espera do Instituto Rodrigo Marques, com poltronas e plantas" loading="lazy"></div>
+  <ul class="legendas cascata"><li>Ambiente acolhedor</li><li>Estrutura completa</li><li>Atendimento com hora marcada</li></ul>
+</section>
+
+<!-- BLOCO 10: tratamentos -->
+<section class="areia" id="tratamentos">
+  <div class="cab surge"><h2>Cuidado completo. Num só lugar.</h2></div>
+  <div class="grade6 cascata">
+    <article class="card"><svg class="ico" aria-hidden="true"><use href="#rosto"/></svg><div><h3>Harmonização Orofacial</h3><p>Procedimentos personalizados para equilibrar os traços e valorizar a beleza natural.</p></div></article>
+    <article class="card"><svg class="ico" aria-hidden="true"><use href="#seringa"/></svg><div><h3>Botox Clube</h3><p>Acompanhamento contínuo com aplicações periódicas de toxina botulínica para suavizar rugas e prevenir marcas de expressão.</p></div></article>
+    <article class="card"><svg class="ico" aria-hidden="true"><use href="#dente"/></svg><div><h3>Lentes de contato dental</h3><p>Correção de cor, forma e tamanho dos dentes.</p></div></article>
+    <article class="card"><svg class="ico" aria-hidden="true"><use href="#implante"/></svg><div><h3>Implantes dentários</h3><p>Reposição de dentes perdidos, devolvendo função e estética.</p></div></article>
+    <article class="card"><svg class="ico" aria-hidden="true"><use href="#protese"/></svg><div><h3>Próteses</h3><p>Reabilitação do sorriso e da mastigação.</p></div></article>
+    <article class="card"><svg class="ico" aria-hidden="true"><use href="#plano"/></svg><div><h3>Avaliação completa</h3><p>O primeiro passo para qualquer tratamento: exame, conversa e plano.</p></div></article>
+  </div>
+</section>
+
+<!-- BLOCO 11: condições -->
+<section class="condicoes" id="o-que-tratamos">
+  <div class="cab surge">
+    <h2>Do bigode chinês ao dente que falta&nbsp;— a gente explica o que dá para fazer.</h2>
+    <a class="pilula" href="https://wa.me/5514997302034" target="_blank" rel="noopener">Tire sua dúvida no WhatsApp <i><svg aria-hidden="true"><use href="#seta"/></svg></i></a>
+  </div>
+  <div class="grupos cascata">
+    <div class="grupo"><h3>Rosto e contorno <span>(7)</span></h3><ul><li>Lábios finos ou sem contorno</li><li>Bigode chinês</li><li>Olheiras</li><li>Maçãs do rosto sem volume</li><li>Mandíbula sem definição</li><li>Nariz</li><li>Assimetrias faciais</li></ul></div>
+    <div class="grupo"><h3>Linhas de expressão <span>(4)</span></h3><ul><li>Rugas na testa</li><li>Pés de galinha</li><li>Linhas entre as sobrancelhas</li><li>Prevenção de marcas</li></ul></div>
+    <div class="grupo"><h3>Sorriso <span>(5)</span></h3><ul><li>Dentes manchados</li><li>Dentes desgastados</li><li>Formato irregular</li><li>Espaços entre os dentes</li><li>Dentes de tamanhos diferentes</li></ul></div>
+    <div class="grupo"><h3>Reabilitação <span>(4)</span></h3><ul><li>Falta de um dente</li><li>Falta de vários dentes</li><li>Prótese que incomoda</li><li>Dificuldade para mastigar</li></ul></div>
+  </div>
+</section>
+
+<!-- VÍDEOS: cada card abre o reel no Instagram.
+     Para tocar dentro do site, coloque o arquivo original na pasta e preencha data-video, ex.: data-video="nariz.mp4" -->
+<section class="videos escuro" id="videos" aria-labelledby="t-videos">
+  <div class="cab surge">
+    <div><h2 id="t-videos">Dr. Rodrigo explica.</h2><p>Vídeos curtos sobre os procedimentos, nas palavras dele.</p></div>
+    <div class="setas"><button type="button" data-passo="-1" aria-label="Vídeos anteriores"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 11h14M12 5l6 6-6 6"/></svg></button><button type="button" data-passo="1" aria-label="Próximos vídeos"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 11h14M12 5l6 6-6 6"/></svg></button></div>
+  </div>
+  <ul class="fita">
+    <li><a class="reel" href="https://www.instagram.com/drrodrigomarquess/reel/DOJduw2ie95/" target="_blank" rel="noopener" data-video="">
+      <div class="capa"><img src="reel-nariz.jpg" alt="" width="900" height="999" loading="lazy"><span class="tocar"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 2v18l15-9Z"/></svg></span></div>
+      <div class="texto"><h3>Preenchimento de nariz</h3><p>Como se trabalham a base e a ponta, sem cirurgia.</p><small>0:42 · <span class="onde">Assistir no Instagram</span></small></div>
+    </a></li>
+    <li><a class="reel" href="https://www.instagram.com/drrodrigomarquess/reel/DN1Kc_s0scb/" target="_blank" rel="noopener" data-video="">
+      <div class="capa"><img src="reel-textura.jpg" alt="" width="900" height="999" loading="lazy"><span class="tocar"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 2v18l15-9Z"/></svg></span></div>
+      <div class="texto"><h3>Forma ou textura?</h3><p>O que observar na harmonização em cada fase da vida.</p><small>1:34 · <span class="onde">Assistir no Instagram</span></small></div>
+    </a></li>
+    <li><a class="reel" href="https://www.instagram.com/drrodrigomarquess/reel/Df7czy0No9C/" target="_blank" rel="noopener" data-video="">
+      <div class="capa"><img src="reel-homens.jpg" alt="" width="900" height="999" loading="lazy"><span class="tocar"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 2v18l15-9Z"/></svg></span></div>
+      <div class="texto"><h3>Cirurgia facial masculina</h3><p>Por que o rosto do homem pede um planejamento próprio.</p><small>1:19 · <span class="onde">Assistir no Instagram</span></small></div>
+    </a></li>
+    <li><a class="reel" href="https://www.instagram.com/drrodrigomarquess/reel/DfUxpp6tUfw/" target="_blank" rel="noopener" data-video="">
+      <div class="capa"><img src="reel-cirurgia.jpg" alt="" width="900" height="999" loading="lazy"><span class="tocar"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 2v18l15-9Z"/></svg></span></div>
+      <div class="texto"><h3>Cirurgia facial</h3><p>Desejo, indicação e planejamento antes de decidir.</p><small>1:07 · <span class="onde">Assistir no Instagram</span></small></div>
+    </a></li>
+    <li><a class="reel" href="https://www.instagram.com/drrodrigomarquess/reel/DPWD9gxABWD/" target="_blank" rel="noopener" data-video="">
+      <div class="capa"><img src="reel-verdades.jpg" alt="" width="900" height="999" loading="lazy"><span class="tocar"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 2v18l15-9Z"/></svg></span></div>
+      <div class="texto"><h3>Verdades da estética</h3><p>Uma conversa direta sobre procedimentos estéticos.</p><small>1:32 · <span class="onde">Assistir no Instagram</span></small></div>
+    </a></li>
+  </ul>
+</section>
+
+<!-- BLOCO 12: caminhos -->
+<section class="caminhos areia">
+  <h2 class="surge">Escolha por onde começar.</h2>
+  <ul class="opcoes cascata">
+    <li><h3>Harmonização</h3><p>realce e equilíbrio do rosto</p></li>
+    <li><h3>Botox Clube</h3><p>prevenção e manutenção</p></li>
+    <li><h3>Lentes</h3><p>sorriso mais harmônico</p></li>
+    <li><h3>Implantes e próteses</h3><p>função e estética de volta</p></li>
+  </ul>
+  <div class="apoio-cta surge">
+    <p>Não sabe qual é o seu caso? A avaliação existe para isso.</p>
+    <button class="pilula" type="button" data-abrir="agendar">Agendar avaliação <i><svg aria-hidden="true"><use href="#seta"/></svg></i></button>
+  </div>
+  <!-- FOTO OPCIONAL (horizontal): <div class="foto tom surge"><img src="paciente.jpg" alt="Paciente sorrindo no consultório" loading="lazy"></div> -->
+</section>
+
+<!-- BLOCO 13: públicos -->
+<section class="publicos" id="para-voce">
+  <article class="publico surge">
+    <h2>Para quem quer realçar</h2>
+    <p>Para quem deseja valorizar os próprios traços com naturalidade.</p>
+    <div class="foto tom"><img src="realcar.jpg" alt="Marcação do rosto antes de um procedimento de harmonização" loading="lazy"></div>
+    <ul><li>Avaliação facial individual</li><li>Planejamento personalizado</li><li>Procedimentos minimamente invasivos</li><li>Resultados naturais</li><li>Realce da simetria facial</li><li>Prevenção de linhas de expressão</li><li>Acompanhamento após o procedimento</li><li>Retornos programados (Botox Clube)</li><li>Orientações de cuidado em casa</li><li>Atendimento com hora marcada</li><li>Mais confiança e autoestima</li></ul>
+  </article>
+  <article class="publico surge">
+    <h2>Para quem precisa reabilitar</h2>
+    <p>Para quem quer voltar a mastigar, falar e sorrir com segurança.</p>
+    <div class="foto"><img src="reabilitar.jpg" alt="Dr. Rodrigo sorrindo ao lado da cadeira durante um atendimento" loading="lazy"></div>
+    <ul><li>Avaliação completa do sorriso</li><li>Exames e planejamento</li><li>Implantes dentários</li><li>Próteses</li><li>Lentes de contato dental</li><li>Correção de cor e formato</li><li>Plano em etapas claras</li><li>Explicação de cada fase</li><li>Acompanhamento do resultado</li><li>Orientação de manutenção</li><li>Retornos periódicos</li><li>Sorriso funcional e harmônico</li></ul>
+  </article>
+</section>
+
+<!-- BLOCO 14: linha do tempo -->
+<section class="tempo escuro" id="como-funciona">
+  <div class="cab surge"><h2>Do primeiro contato ao resultado&nbsp;— no seu tempo.</h2></div>
+  <ol class="etapas cascata">
+    <li><div class="bola"><svg class="ico" aria-hidden="true"><use href="#conversa"/></svg></div><div><h3>No primeiro contato</h3><p>Comece sem complicação.</p><ul><li>Chame no WhatsApp</li><li>Agende sua avaliação</li><li>Tire as primeiras dúvidas</li></ul></div></li>
+    <li><div class="bola"><svg class="ico" aria-hidden="true"><use href="#plano"/></svg></div><div><h3>Na avaliação</h3><p>Clareza sobre o seu caso.</p><ul><li>Exame e conversa individual</li><li>Entenda o que pode ser feito</li><li>Receba um plano personalizado</li></ul></div></li>
+    <li><div class="bola"><svg class="ico" aria-hidden="true"><use href="#ciclo"/></svg></div><div><h3>Nos meses seguintes</h3><p>Resultado que acompanha você.</p><ul><li>Tratamento em etapas</li><li>Retornos programados</li><li>Manutenção do resultado</li></ul></div></li>
+  </ol>
+</section>
+
+<!-- BLOCO 15: dúvidas -->
+<section class="faq" id="duvidas">
+  <div class="foto"><img src="detalhe.jpg" alt="Dr. Rodrigo de máscara e luvas durante um procedimento" loading="lazy"></div>
+  <div>
+    <h2 class="surge">Respostas rápidas.</h2>
+    <div id="perguntas">
+      <div class="pergunta"><h3><button type="button" aria-expanded="true" aria-controls="r1" id="p1">Quais áreas do rosto podem ser tratadas?<svg aria-hidden="true"><use href="#mais"/></svg></button></h3><div class="resposta aberta" id="r1" role="region" aria-labelledby="p1"><div><p>Lábios, bigode chinês, olheiras, maçãs do rosto, mandíbula, nariz e testa são as mais comuns.</p></div></div></div>
+      <div class="pergunta"><h3><button type="button" aria-expanded="false" aria-controls="r2" id="p2">Quanto tempo duram os resultados?<svg aria-hidden="true"><use href="#mais"/></svg></button></h3><div class="resposta" id="r2" role="region" aria-labelledby="p2"><div><p>Depende do procedimento: a toxina botulínica dura em média de 4 a 6 meses, e o ácido hialurônico, de 9 a 18 meses.</p></div></div></div>
+      <div class="pergunta"><h3><button type="button" aria-expanded="false" aria-controls="r3" id="p3">Em quanto tempo vejo o resultado?<svg aria-hidden="true"><use href="#mais"/></svg></button></h3><div class="resposta" id="r3" role="region" aria-labelledby="p3"><div><p>O ácido hialurônico mostra resultado quase imediato; a toxina botulínica, de 3 a 7 dias.</p></div></div></div>
+      <div class="pergunta"><h3><button type="button" aria-expanded="false" aria-controls="r4" id="p4">A harmonização fica artificial?<svg aria-hidden="true"><use href="#mais"/></svg></button></h3><div class="resposta" id="r4" role="region" aria-labelledby="p4"><div><p>O planejamento é individual e busca realçar os traços naturais de cada pessoa.</p></div></div></div>
+      <div class="pergunta"><h3><button type="button" aria-expanded="false" aria-controls="r5" id="p5">O que é o Botox Clube?<svg aria-hidden="true"><use href="#mais"/></svg></button></h3><div class="resposta" id="r5" role="region" aria-labelledby="p5"><div><p>Um acompanhamento contínuo, com aplicações periódicas de toxina botulínica planejadas para manter o resultado e prevenir marcas de expressão.</p></div></div></div>
+      <div class="pergunta"><h3><button type="button" aria-expanded="false" aria-controls="r6" id="p6">Quanto tempo duram as lentes de contato dental?<svg aria-hidden="true"><use href="#mais"/></svg></button></h3><div class="resposta" id="r6" role="region" aria-labelledby="p6"><div><p>Depende dos cuidados com higiene, do tipo de mordida, da alimentação e dos retornos periódicos ao dentista.</p></div></div></div>
+      <div class="pergunta"><h3><button type="button" aria-expanded="false" aria-controls="r7" id="p7">Existe idade para colocar implante?<svg aria-hidden="true"><use href="#mais"/></svg></button></h3><div class="resposta" id="r7" role="region" aria-labelledby="p7"><div><p>A indicação é avaliada caso a caso, na consulta.</p></div></div></div>
+      <div class="pergunta"><h3><button type="button" aria-expanded="false" aria-controls="r8" id="p8">Preciso fazer avaliação antes?<svg aria-hidden="true"><use href="#mais"/></svg></button></h3><div class="resposta" id="r8" role="region" aria-labelledby="p8"><div><p>Sim. Todo tratamento começa com uma avaliação individual.</p></div></div></div>
+      <div class="pergunta"><h3><button type="button" aria-expanded="false" aria-controls="r9" id="p9">Onde fica o Instituto?<svg aria-hidden="true"><use href="#mais"/></svg></button></h3><div class="resposta" id="r9" role="region" aria-labelledby="p9"><div><p>Rua Azaleia, 399, Loja 15, Cond. Boulevard Cidade, Chácara Floresta, Botucatu/SP.</p></div></div></div>
+      <div class="pergunta"><h3><button type="button" aria-expanded="false" aria-controls="r10" id="p10">Como agendo?<svg aria-hidden="true"><use href="#mais"/></svg></button></h3><div class="resposta" id="r10" role="region" aria-labelledby="p10"><div><p>Pelo WhatsApp <a href="https://wa.me/5514997302034" target="_blank" rel="noopener">(14) 99730-2034</a> ou pelo botão "Agendar avaliação" deste site.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOCO 16: chamada final -->
+<section class="final areia" id="contato">
+  <div class="surge">
+    <h2><span>Planejado com cuidado.</span> <span>Feito com precisão.</span> <span>Pensado para você.</span></h2>
+    <button class="pilula" type="button" data-abrir="agendar">Agendar avaliação <i><svg aria-hidden="true"><use href="#seta"/></svg></i></button>
+  </div>
+  <figure class="surge">
+    <div class="foto tom"><img src="dr-rodrigo.jpg" alt="Dr. Rodrigo Rosa Marques" loading="lazy"></div>
+    <figcaption><strong>Dr. Rodrigo Rosa Marques</strong><br>Responsável técnico · Cirurgião-Dentista — CRO-SP 78648</figcaption>
+  </figure>
+</section>
+<section class="fale areia" aria-labelledby="t-fale">
+  <div class="caixa">
+    <h2 id="t-fale">Fale com a gente</h2>
+    <form data-zap novalidate>
+      <div><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required aria-describedby="f-estado"></div>
+      <div><label for="f-tel">WhatsApp</label><input id="f-tel" name="tel" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(00) 00000-0000" required aria-describedby="f-estado"></div>
+      <p class="consentimento">Ao enviar, você concorda com o uso dos seus dados para contato, conforme nossa <button type="button" data-abrir="privacidade">Política de Privacidade</button> (LGPD).</p>
+      <button class="pilula">Chamar no WhatsApp <i><svg aria-hidden="true"><use href="#seta"/></svg></i></button>
+      <p class="estado" id="f-estado" role="status"></p>
+    </form>
+  </div>
+  <iframe title="Mapa com a localização do Instituto Rodrigo Marques" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua%20Azaleia%2C%20399%2C%20Ch%C3%A1cara%20Floresta%2C%20Botucatu%20-%20SP%2C%2018603-550&amp;hl=pt-BR&amp;z=16&amp;output=embed"></iframe>
+</section>
+</main>
+
+<!-- BLOCO 17: rodapé -->
+<footer class="escuro">
+  <div class="rod">
+    <nav aria-label="Rodapé"><h2>Navegação</h2><a href="#tratamentos">Tratamentos</a><a href="#o-que-tratamos">O que tratamos</a><a href="#para-voce">Para você</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
+    <div><h2>Redes</h2><a href="https://www.instagram.com/institutorodrigomarques/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@institutorodrigomarques" target="_blank" rel="noopener">TikTok</a></div>
+    <div class="larga"><h2>Contato</h2><a href="https://wa.me/5514997302034" target="_blank" rel="noopener">WhatsApp (14) 99730-2034</a><p>Rua Azaleia, 399 — Térreo 1, Loja 15 — Cond. Boulevard Cidade — Chácara Floresta — Botucatu/SP — CEP 18603-550</p></div>
+    <div class="larga"><h2>Legal</h2><button type="button" data-abrir="privacidade">Política de Privacidade</button><button type="button" data-abrir="cookies">Política de Cookies</button></div>
+  </div>
+  <div class="identifica">
+    <p>Instituto Rodrigo Marques · FR Clínica de Odontologia e Estética Facial LTDA · CNPJ 32.814.224/0001-23 · Responsável técnico: Dr. Rodrigo Rosa Marques — Cirurgião-Dentista — CRO-SP 78648</p>
+    <p>© 2026 Instituto Rodrigo Marques. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<a class="zap" href="https://wa.me/5514997302034" target="_blank" rel="noopener" aria-label="Falar com o Instituto pelo WhatsApp"><svg class="ico" aria-hidden="true"><use href="#zap"/></svg></a>
+
+<!-- BLOCO 3: modal de agendamento -->
+<dialog id="agendar" aria-labelledby="t-agendar">
+  <div class="dlg-topo"><h2 id="t-agendar">Agende sua avaliação</h2><button class="fechar" type="button" data-fechar>Fechar</button></div>
+  <p>Conte o que você quer cuidar e a gente responde pelo WhatsApp.</p>
+  <form data-zap novalidate>
+    <div><label for="m-nome">Nome*</label><input id="m-nome" name="nome" autocomplete="name" required autofocus aria-describedby="m-estado"></div>
+    <div><label for="m-tel">WhatsApp*</label><input id="m-tel" name="tel" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(00) 00000-0000" required aria-describedby="m-estado"></div>
+    <div><label for="m-int">Interesse</label><select id="m-int" name="interesse">
+      <option value="harmonização orofacial">Harmonização orofacial</option>
+      <option value="Botox Clube">Botox Clube</option>
+      <option value="lentes de contato dental">Lentes de contato dental</option>
+      <option value="implantes">Implantes</option>
+      <option value="próteses">Próteses</option>
+      <option value="" selected>Ainda não sei</option>
+    </select></div>
+    <p class="consentimento">Ao enviar, você concorda com o uso dos seus dados para contato, conforme nossa <button type="button" data-abrir="privacidade">Política de Privacidade</button> (LGPD).</p>
+    <button class="pilula">Enviar pelo WhatsApp <i><svg aria-hidden="true"><use href="#seta"/></svg></i></button>
+    <p class="estado" id="m-estado" role="status"></p>
+  </form>
+</dialog>
+
+<dialog id="assistir" aria-labelledby="t-assistir">
+  <div class="dlg-topo"><h2 id="t-assistir">Vídeo</h2><button class="fechar" type="button" data-fechar>Fechar</button></div>
+  <video controls playsinline preload="none"></video>
+</dialog>
+
+<dialog id="privacidade" aria-labelledby="t-priv">
+  <div class="dlg-topo"><h2 id="t-priv">Política de Privacidade</h2><button class="fechar" type="button" data-fechar>Fechar</button></div>
+  <p>Este site é do Instituto Rodrigo Marques (FR Clínica de Odontologia e Estética Facial LTDA, CNPJ 32.814.224/0001-23).</p>
+  <h3>Dados dos formulários</h3>
+  <p>O site não armazena o que você digita. Seu nome e seu interesse são usados para montar uma mensagem no WhatsApp, e só chegam à clínica se você a enviar.</p>
+  <h3>Uso das mensagens</h3>
+  <p>Usamos os dados recebidos no WhatsApp para responder e organizar o agendamento. Evite enviar informações de saúde que não sejam necessárias nesse primeiro contato.</p>
+  <h3>Serviços de terceiros</h3>
+  <p>O mapa e as fontes são carregados do Google, que pode receber dados técnicos, como o endereço IP. WhatsApp, Instagram e TikTok seguem as próprias políticas.</p>
+  <h3>Seus direitos</h3>
+  <p>Pela LGPD (Lei 13.709/2018), você pode pedir acesso, correção ou exclusão dos seus dados, nos limites da lei. Fale conosco pelo WhatsApp (14) 99730-2034.</p>
+</dialog>
+
+<dialog id="cookies" aria-labelledby="t-cook">
+  <div class="dlg-topo"><h2 id="t-cook">Política de Cookies</h2><button class="fechar" type="button" data-fechar>Fechar</button></div>
+  <p>Cookies são pequenos arquivos que um site grava no seu navegador.</p>
+  <h3>Cookies deste site</h3>
+  <p>Este site não grava cookies próprios nem usa ferramentas de análise ou publicidade.</p>
+  <h3>Cookies de terceiros</h3>
+  <p>O mapa incorporado do Google pode usar cookies, conforme a política do próprio Google.</p>
+  <h3>Como controlar</h3>
+  <p>Você pode bloquear ou apagar cookies nas configurações do seu navegador.</p>
+</dialog>
+
+<script>
+const ZAP = "https://wa.me/5514997302034";
+const $ = (s, e = document) => e.querySelector(s);
+const $$ = (s, e = document) => [...e.querySelectorAll(s)];
+
+/* Barra ganha fundo ao rolar; botão flutuante aparece depois do hero */
+const topo = $(".topo");
+const aoRolar = () => topo.classList.toggle("rolou", scrollY > 24);
+addEventListener("scroll", aoRolar, {passive:true});
+aoRolar();
+new IntersectionObserver(([e]) => $(".zap").classList.toggle("visivel", !e.isIntersecting)).observe($(".hero"));
+
+/* Menu em tela cheia: o resto da página fica inerte, o que prende o foco */
+const menu = $("#menu"), abreMenu = $(".abre-menu");
+const fundo = [topo, $("main"), $("footer"), $(".zap")];
+function alternaMenu(aberto, devolveFoco = true){
+  menu.classList.toggle("aberto", aberto);
+  abreMenu.setAttribute("aria-expanded", aberto);
+  document.body.classList.toggle("travado", aberto);
+  fundo.forEach(e => e.inert = aberto);
+  if (aberto) $("#fechaMenu").focus();
+  else if (devolveFoco) abreMenu.focus();
+}
+abreMenu.addEventListener("click", () => alternaMenu(true));
+$("#fechaMenu").addEventListener("click", () => alternaMenu(false));
+menu.addEventListener("click", e => e.target.closest('a[href^="#"]') && alternaMenu(false, false));
+document.addEventListener("keydown", e => e.key === "Escape" && menu.classList.contains("aberto") && alternaMenu(false));
+matchMedia("(min-width:1000px)").addEventListener("change", e => e.matches && menu.classList.contains("aberto") && alternaMenu(false, false));
+
+/* Modais: <dialog> nativo, com ESC; Tab circula dentro */
+$$("[data-abrir]").forEach(b => b.addEventListener("click", () => {
+  if (menu.contains(b)) alternaMenu(false);
+  const d = document.getElementById(b.dataset.abrir);
+  if (d.id === "agendar") limpaEstado($("form", d));
+  d.showModal();
+  d.scrollTop = 0;
+}));
+$$("dialog").forEach(d => {
+  d.addEventListener("click", e => (e.target === d || e.target.closest("[data-fechar]")) && d.close());
+  d.addEventListener("keydown", e => {
+    if (e.key !== "Tab") return;
+    const f = $$("button,input,select,a[href]", d), i = f[0], u = f[f.length-1];
+    if (e.shiftKey && document.activeElement === i) { e.preventDefault(); u.focus(); }
+    else if (!e.shiftKey && document.activeElement === u) { e.preventDefault(); i.focus(); }
+  });
+});
+
+/* Formulários: validam e abrem o WhatsApp. Nada é armazenado. */
+const digitos = v => v.replace(/\D/g, "");
+function limpaEstado(form){
+  const p = $(".estado", form);
+  p.className = "estado"; p.textContent = "";
+  $$("[aria-invalid]", form).forEach(c => c.removeAttribute("aria-invalid"));
+}
+$$("[data-zap]").forEach(form => {
+  const {nome, tel, interesse} = form.elements, estado = $(".estado", form);
+  tel.addEventListener("input", () => {
+    const d = digitos(tel.value).slice(0, 11), corte = d.length > 10 ? 7 : 6;
+    tel.value = d.length > 6 ? `(${d.slice(0,2)}) ${d.slice(2,corte)}-${d.slice(corte)}`
+      : d.length > 2 ? `(${d.slice(0,2)}) ${d.slice(2)}` : d;
+  });
+  [nome, tel].forEach(c => c.addEventListener("input", () => c.removeAttribute("aria-invalid")));
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    limpaEstado(form);
+    const erros = [];
+    if (!nome.value.trim()) erros.push(nome);
+    if (digitos(tel.value).length < 10) erros.push(tel);
+    if (erros.length) {
+      erros.forEach(c => c.setAttribute("aria-invalid", "true"));
+      estado.classList.add("erro");
+      estado.textContent = "Confira os campos destacados.";
+      erros[0].focus();
+      return;
+    }
+    const n = nome.value.trim();
+    const msg = interesse?.value
+      ? `Olá! Sou ${n} e tenho interesse em ${interesse.value}. Vim pelo site.`
+      : `Olá! Sou ${n} e quero agendar uma avaliação. Vim pelo site.`;
+    const url = `${ZAP}?text=${encodeURIComponent(msg)}`;
+    const aba = window.open(url, "_blank");
+    if (aba) aba.opener = null; else location.href = url;
+    estado.classList.add("ok");
+    estado.textContent = "Pronto! Abrimos o WhatsApp para você.";
+  });
+});
+
+/* Carrossel: duplica os cards para o loop */
+const esteira = $(".esteira");
+[...esteira.children].forEach(c => {
+  const copia = c.cloneNode(true);
+  copia.setAttribute("aria-hidden", "true");
+  esteira.append(copia);
+});
+$("#pausa").addEventListener("click", e => {
+  const parada = esteira.classList.toggle("parada");
+  e.target.setAttribute("aria-pressed", parada);
+});
+
+/* Vídeos: setas movem a fita; com data-video preenchido, o card toca no próprio site */
+const fita = $(".fita"), setas = $$(".setas button");
+const atualizaSetas = () => {
+  const fim = fita.scrollWidth - fita.clientWidth;
+  setas[0].setAttribute("aria-disabled", fita.scrollLeft < 8);
+  setas[1].setAttribute("aria-disabled", fita.scrollLeft > fim - 8);
+};
+setas.forEach(b => b.addEventListener("click", () => {
+  const passo = fita.children[1].offsetLeft - fita.children[0].offsetLeft;
+  fita.scrollBy({left: b.dataset.passo * passo, behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth"});
+}));
+fita.addEventListener("scroll", atualizaSetas, {passive:true});
+addEventListener("resize", atualizaSetas);
+atualizaSetas();
+const assistir = $("#assistir"), tela = $("video", assistir);
+$$(".reel").forEach(a => {
+  if (!a.dataset.video) return;
+  $(".onde", a).textContent = "Assistir";
+  a.addEventListener("click", e => {
+    e.preventDefault();
+    $("h2", assistir).textContent = $("h3", a).textContent;
+    tela.src = a.dataset.video;
+    assistir.showModal();
+    tela.play().catch(() => {});
+  });
+});
+assistir.addEventListener("close", () => { tela.pause(); tela.removeAttribute("src"); tela.load(); });
+
+/* Dúvidas: uma aberta por vez */
+$("#perguntas").addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  const abrir = b.getAttribute("aria-expanded") === "false";
+  $$("#perguntas button").forEach(o => {
+    const sim = o === b && abrir;
+    o.setAttribute("aria-expanded", sim);
+    document.getElementById(o.getAttribute("aria-controls")).classList.toggle("aberta", sim);
+  });
+});
+
+/* Entrada ao rolar, em cascata nas listas e cards */
+$$(".cascata").forEach(g => [...g.children].forEach((c, i) => {
+  c.classList.add("surge");
+  c.style.setProperty("--d", i * 80 + "ms");
+}));
+const obs = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("visto"); obs.unobserve(e.target); }
+}), {rootMargin:"0px 0px -6% 0px"});
+$$(".surge").forEach(e => obs.observe(e));
+</script>
+</body>
+</html>
